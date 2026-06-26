@@ -22,5 +22,10 @@ public class coin_toss_game {
 
     public void displayResults() {
         System.out.println("Heads: " + headsCount + ", Tails: " + tailsCount);
+        if (headsCount > tailsCount) {
+            System.out.println("You won!");
+        } else if (tailsCount > headsCount) {
+            System.out.println("You lost!");
+        }
     }
 }
